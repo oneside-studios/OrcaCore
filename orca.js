@@ -694,6 +694,7 @@
     });
   }
 
-  if (typeof module !== "undefined" && module.exports) module.exports = Orca;
-  else root.Orca = Orca;
-})(typeof window !== "undefined" ? window : this);
+  root.Orca = Orca;
+})(typeof window !== "undefined" ? window : globalThis);
+
+export default globalThis.Orca;
